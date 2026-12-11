@@ -71,3 +71,13 @@ A clarification of the endpoint step in Bohner and Peterson’s Theorem 6.59. On
 [Pinned proof repository](https://github.com/texasautiger/barrier-contact-659/tree/542295a979fb930d331e8eec14e7de176cd5fd12) · [Read the PDF](https://github.com/texasautiger/barrier-contact-659/blob/542295a979fb930d331e8eec14e7de176cd5fd12/paper/barrier-contact.pdf) · [LaTeX source](https://github.com/texasautiger/barrier-contact-659/blob/542295a979fb930d331e8eec14e7de176cd5fd12/paper/barrier-contact.tex) · [Lean axiom audit](https://github.com/texasautiger/barrier-contact-659/blob/542295a979fb930d331e8eec14e7de176cd5fd12/audit.txt)
 
 **Status:** Prepared for AFTS Tier 3. The contact theorem and mixed example were checked locally with Lean 4.36.0.
+
+## Second order initial data at a terminal jump on a time scale
+
+John M. Davis · December 11, 2026
+
+A clarification of the uniqueness conclusion of Bohner and Peterson’s Theorem 3.4. Continuity of the velocity on the first derivative domain suffices for uniqueness on the whole time scale. The textbook’s iterated derivative gives this continuity. An example on `[0,1] ∪ {2}` shows where the original Chapter 3 formulation can lose uniqueness.
+
+[Pinned proof repository](https://github.com/texasautiger/terminal-jump-34/tree/b4268318d94d9b5a920c07a2661106946d39f84e) · [Read the PDF](https://github.com/texasautiger/terminal-jump-34/blob/b4268318d94d9b5a920c07a2661106946d39f84e/paper/initial-data-terminal-jump.pdf) · [LaTeX source](https://github.com/texasautiger/terminal-jump-34/blob/b4268318d94d9b5a920c07a2661106946d39f84e/paper/initial-data-terminal-jump.tex) · [AFTS patch](https://github.com/texasautiger/terminal-jump-34/blob/b4268318d94d9b5a920c07a2661106946d39f84e/patches/Theorem34-AFTS.patch) · [Lean axiom audit](https://github.com/texasautiger/terminal-jump-34/blob/b4268318d94d9b5a920c07a2661106946d39f84e/audit.txt)
+
+**Status:** Prepared for AFTS Tier 3. The uniqueness theorem and terminal jump example were checked locally with Lean 4.36.0.

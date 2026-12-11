@@ -16,3 +16,6 @@
 [submodule "notes/barrier-contact-659"]
 	path = notes/barrier-contact-659
 	url = https://github.com/texasautiger/barrier-contact-659
+[submodule "notes/terminal-jump-34"]
+	path = notes/terminal-jump-34
+	url = https://github.com/texasautiger/terminal-jump-34
