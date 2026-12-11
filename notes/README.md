@@ -41,3 +41,13 @@ A correction note on Bohner and Peterson’s Theorem 7.43 (and Theorem 6.47, who
 [Proof repository](https://github.com/texasautiger/lean-reid-roundabout) · [Read the PDF (DOI)](https://doi.org/10.5281/zenodo.25072307) · [PDF on GitHub](https://github.com/texasautiger/lean-reid-roundabout/blob/32550bb6b289af889c7844216e1d1e8b1744959d/paper/reid-roundabout-note.pdf) · [LaTeX source](https://github.com/texasautiger/lean-reid-roundabout/blob/32550bb6b289af889c7844216e1d1e8b1744959d/paper/reid-roundabout-note.tex) · [Lean axiom audit](https://github.com/texasautiger/lean-reid-roundabout/blob/32550bb6b289af889c7844216e1d1e8b1744959d/scripts/audit_axioms.lean)
 
 **Status:** Posted on AFTS as [AFTS-N-2026-001](https://timescales.org/archive.html#AFTS-N-2026-001) · DOI [10.5281/zenodo.25072307](https://doi.org/10.5281/zenodo.25072307).
+
+## A jump-multiplier criterion for Levinson dichotomy on isolated time scales
+
+John M. Davis · December 11, 2026
+
+Example 5.86 already states the limiting multiplier criterion on isolated time scales. The note gives a direct proof on an isolated tail and an example on the dyadic scale where (5.61) holds and (5.75) fails on every tail.
+
+[Pinned proof repository](https://github.com/texasautiger/jump-multiplier-criterion/tree/78f183c48c7998b65d6c9c5c36c51ae95e3ce53b) · [Read the PDF](https://github.com/texasautiger/jump-multiplier-criterion/blob/78f183c48c7998b65d6c9c5c36c51ae95e3ce53b/paper/jump-multiplier-criterion.pdf) · [LaTeX source](https://github.com/texasautiger/jump-multiplier-criterion/blob/78f183c48c7998b65d6c9c5c36c51ae95e3ce53b/paper/jump-multiplier-criterion.tex) · [Lean axiom audit](https://github.com/texasautiger/jump-multiplier-criterion/blob/78f183c48c7998b65d6c9c5c36c51ae95e3ce53b/audit.txt)
+
+**Status:** Prepared for AFTS Tier 3. Both modules built locally against the pinned AFTS revision.

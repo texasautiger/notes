@@ -7,3 +7,6 @@
 [submodule "notes/lean-reid-roundabout"]
 	path = notes/lean-reid-roundabout
 	url = https://github.com/texasautiger/lean-reid-roundabout
+[submodule "notes/jump-multiplier-criterion"]
+	path = notes/jump-multiplier-criterion
+	url = https://github.com/texasautiger/jump-multiplier-criterion
