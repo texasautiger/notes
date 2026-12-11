@@ -61,3 +61,13 @@ A small extension of Bohner and Peterson’s Theorem 6.57. Ordinary nondecrease 
 [Pinned proof repository](https://github.com/texasautiger/nondecreasing-dirichlet-657/tree/f5865bd37d75b0d65c0d4d5308f4280a78ace584) · [Read the PDF](https://github.com/texasautiger/nondecreasing-dirichlet-657/blob/f5865bd37d75b0d65c0d4d5308f4280a78ace584/paper/nondecreasing-dirichlet-657.pdf) · [LaTeX source](https://github.com/texasautiger/nondecreasing-dirichlet-657/blob/f5865bd37d75b0d65c0d4d5308f4280a78ace584/paper/nondecreasing-dirichlet-657.tex) · [Lean axiom audit](https://github.com/texasautiger/nondecreasing-dirichlet-657/blob/f5865bd37d75b0d65c0d4d5308f4280a78ace584/audit.txt)
 
 **Status:** Prepared for AFTS Tier 3. The theorem and example were checked locally with Lean 4.36.0.
+
+## Propagation of contact between lower and upper solutions on time scales
+
+John M. Davis · December 11, 2026
+
+A clarification of the endpoint step in Bohner and Peterson’s Theorem 6.59. On the mixed time scale `[-1,0] ∪ {1,2}`, the double forward jump omits 0 and 1. The note proves how agreement at the available endpoints determines the missing barrier values under the ambient AFTS hypotheses.
+
+[Pinned proof repository](https://github.com/texasautiger/barrier-contact-659/tree/542295a979fb930d331e8eec14e7de176cd5fd12) · [Read the PDF](https://github.com/texasautiger/barrier-contact-659/blob/542295a979fb930d331e8eec14e7de176cd5fd12/paper/barrier-contact.pdf) · [LaTeX source](https://github.com/texasautiger/barrier-contact-659/blob/542295a979fb930d331e8eec14e7de176cd5fd12/paper/barrier-contact.tex) · [Lean axiom audit](https://github.com/texasautiger/barrier-contact-659/blob/542295a979fb930d331e8eec14e7de176cd5fd12/audit.txt)
+
+**Status:** Prepared for AFTS Tier 3. The contact theorem and mixed example were checked locally with Lean 4.36.0.

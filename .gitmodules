@@ -13,3 +13,6 @@
 [submodule "notes/nondecreasing-dirichlet-657"]
 	path = notes/nondecreasing-dirichlet-657
 	url = https://github.com/texasautiger/nondecreasing-dirichlet-657
+[submodule "notes/barrier-contact-659"]
+	path = notes/barrier-contact-659
+	url = https://github.com/texasautiger/barrier-contact-659
