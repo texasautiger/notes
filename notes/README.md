@@ -81,3 +81,13 @@ A clarification of the uniqueness conclusion of Bohner and Peterson’s Theorem 
 [Pinned proof repository](https://github.com/texasautiger/terminal-jump-34/tree/a50c9948daeb7014594b91fef8e0b724325ef24d) · [Read the PDF](https://github.com/texasautiger/terminal-jump-34/blob/a50c9948daeb7014594b91fef8e0b724325ef24d/paper/initial-data-terminal-jump.pdf) · [LaTeX source](https://github.com/texasautiger/terminal-jump-34/blob/a50c9948daeb7014594b91fef8e0b724325ef24d/paper/initial-data-terminal-jump.tex) · [AFTS patch](https://github.com/texasautiger/terminal-jump-34/blob/a50c9948daeb7014594b91fef8e0b724325ef24d/patches/Theorem34-AFTS.patch) · [Lean axiom audit](https://github.com/texasautiger/terminal-jump-34/blob/a50c9948daeb7014594b91fef8e0b724325ef24d/audit.txt)
 
 **Status:** Prepared for AFTS Tier 3. The uniqueness theorem and terminal jump example were checked locally with Lean 4.36.0.
+
+## The sign of the conjugate Green function at a terminal jump
+
+John M. Davis · December 11, 2026
+
+A correction to the strict negativity assertion in Bohner and Peterson’s Theorem 4.80. At an interior pair the canonical conjugate Green function is strictly negative exactly when the forward jump of the source lies before the right boundary. When the jump reaches the boundary, the entire column vanishes. The Lean proof verifies the mixed example on `{0,1} ∪ [2,3]` against the printed hypotheses.
+
+[Pinned proof repository](https://github.com/texasautiger/green-sign-480/tree/180b0a08bc42e9c187b023bb7d49409ade1b030c) · [Read the PDF](https://github.com/texasautiger/green-sign-480/blob/180b0a08bc42e9c187b023bb7d49409ade1b030c/paper/green-sign-480.pdf) · [LaTeX source](https://github.com/texasautiger/green-sign-480/blob/180b0a08bc42e9c187b023bb7d49409ade1b030c/paper/green-sign-480.tex) · [Lean proof](https://github.com/texasautiger/green-sign-480/blob/180b0a08bc42e9c187b023bb7d49409ade1b030c/GreenSign480.lean) · [Lean axiom audit](https://github.com/texasautiger/green-sign-480/blob/180b0a08bc42e9c187b023bb7d49409ade1b030c/audit.txt)
+
+Prepared for AFTS Tier 3. Verified locally with Lean 4.36.0.

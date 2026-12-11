@@ -19,3 +19,6 @@
 [submodule "notes/terminal-jump-34"]
 	path = notes/terminal-jump-34
 	url = https://github.com/texasautiger/terminal-jump-34
+[submodule "notes/green-sign-480"]
+	path = notes/green-sign-480
+	url = https://github.com/texasautiger/green-sign-480
