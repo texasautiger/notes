@@ -1,14 +1,26 @@
 # Time-scale notes
 
+Each note lives in its own repository, so that the Archive of Formalized Time Scales (AFTS) can verify it and Zenodo can give it a DOI. Each repository also appears as a folder in this directory: a git submodule pinned to the commit that AFTS verified. Clicking a folder on GitHub opens that commit of the note's repository.
+
+To add a note, create its repository, then run
+
+```
+git submodule add https://github.com/texasautiger/<repo> notes/<repo>
+git -C notes/<repo> checkout <commit>
+git add .gitmodules notes/<repo>
+```
+
+and add an entry below.
+
 ## Trapping solutions between upper and lower solutions on a time scale
 
 John M. Davis · December 10, 2026
 
 A proof note on Bohner and Peterson’s Theorem 6.54. A mixed time scale exposes a discontinuity in the modified forcing in the printed proof. A Green operator with two time arguments gives the existence result. The counterexample and the repaired theorem have been checked in Lean against the Archive of Formalized Time Scales (AFTS).
 
-[Proof repository](https://github.com/texasautiger/upper-lower-solutions-654) · [Read the PDF](https://github.com/texasautiger/upper-lower-solutions-654/blob/main/paper/upper-lower-solutions.pdf) · [Lean verification audit](https://github.com/texasautiger/upper-lower-solutions-654/blob/main/audit.txt)
+[Proof repository](https://github.com/texasautiger/upper-lower-solutions-654) · [Read the PDF](https://github.com/texasautiger/upper-lower-solutions-654/blob/e01d4ca6e012a4313feb79002fdccd845659708c/paper/upper-lower-solutions.pdf) · [Lean verification audit](https://github.com/texasautiger/upper-lower-solutions-654/blob/e01d4ca6e012a4313feb79002fdccd845659708c/audit.txt)
 
-**Status:** Prepared for AFTS Tier 3 submission.
+**Status:** Submitted to AFTS as AFTS-N-2026-003 ([registration](https://github.com/timescales-lean/TimeScales/pull/33)); DOI pending.
 
 ## Backward jumps in time scale continuation: a finite dimensional estimate and a Banach space counterexample
 
@@ -17,3 +29,13 @@ John M. Davis · December 10, 2026
 A small extension of Bohner and Peterson’s Corollary 8.22. The predecessor estimate follows in finite dimension. In a separable infinite dimensional Banach space, a bijective jump map has a unique predecessor of zero of norm 2, exceeding the bound of 3/4. Its solution exists at every integer time.
 
 [Proof repository](https://github.com/texasautiger/backward-jumps-822) · [Read the PDF](https://github.com/texasautiger/backward-jumps-822/blob/a528cc11686b3bc7dcac20687fa26eee86333319/paper/backward-jumps-822.pdf) · [LaTeX source](https://github.com/texasautiger/backward-jumps-822/blob/a528cc11686b3bc7dcac20687fa26eee86333319/paper/backward-jumps-822.tex) · [Lean verification audit](https://github.com/texasautiger/backward-jumps-822/blob/a528cc11686b3bc7dcac20687fa26eee86333319/audit.txt)
+
+## Reid's roundabout theorem on time scales: one-sided dense points matter
+
+John M. Davis · December 10, 2026
+
+A correction note on Bohner and Peterson’s Theorem 7.43 (and Theorem 6.47, whose proof uses it), which the book states without proof. With the book’s definition of a dense point, the implication from disconjugacy to positivity of the quadratic functional fails: on T = [0, 1] ∪ {2}, the equation x^ΔΔ + π² x^σ = 0 is disconjugate, yet the functional vanishes on an admissible pair. The repaired theorem adds invertibility of the principal solution at one-sided dense points. It has been checked in Lean against the Archive of Formalized Time Scales (AFTS).
+
+[Proof repository](https://github.com/texasautiger/lean-reid-roundabout) · [Read the PDF (DOI)](https://doi.org/10.5281/zenodo.25072307) · [PDF on GitHub](https://github.com/texasautiger/lean-reid-roundabout/blob/32550bb6b289af889c7844216e1d1e8b1744959d/paper/reid-roundabout-note.pdf) · [LaTeX source](https://github.com/texasautiger/lean-reid-roundabout/blob/32550bb6b289af889c7844216e1d1e8b1744959d/paper/reid-roundabout-note.tex) · [Lean axiom audit](https://github.com/texasautiger/lean-reid-roundabout/blob/32550bb6b289af889c7844216e1d1e8b1744959d/scripts/audit_axioms.lean)
+
+**Status:** Posted on AFTS as [AFTS-N-2026-001](https://timescales.org/archive.html#AFTS-N-2026-001) · DOI [10.5281/zenodo.25072307](https://doi.org/10.5281/zenodo.25072307).

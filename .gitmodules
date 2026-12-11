@@ -1,0 +1,9 @@
+[submodule "notes/upper-lower-solutions-654"]
+	path = notes/upper-lower-solutions-654
+	url = https://github.com/texasautiger/upper-lower-solutions-654
+[submodule "notes/backward-jumps-822"]
+	path = notes/backward-jumps-822
+	url = https://github.com/texasautiger/backward-jumps-822
+[submodule "notes/lean-reid-roundabout"]
+	path = notes/lean-reid-roundabout
+	url = https://github.com/texasautiger/lean-reid-roundabout
