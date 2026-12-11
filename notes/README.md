@@ -91,3 +91,13 @@ A correction to the strict negativity assertion in Bohner and Peterson’s Theor
 [Pinned proof repository](https://github.com/texasautiger/green-sign-480/tree/180b0a08bc42e9c187b023bb7d49409ade1b030c) · [Read the PDF](https://github.com/texasautiger/green-sign-480/blob/180b0a08bc42e9c187b023bb7d49409ade1b030c/paper/green-sign-480.pdf) · [LaTeX source](https://github.com/texasautiger/green-sign-480/blob/180b0a08bc42e9c187b023bb7d49409ade1b030c/paper/green-sign-480.tex) · [Lean proof](https://github.com/texasautiger/green-sign-480/blob/180b0a08bc42e9c187b023bb7d49409ade1b030c/GreenSign480.lean) · [Lean axiom audit](https://github.com/texasautiger/green-sign-480/blob/180b0a08bc42e9c187b023bb7d49409ade1b030c/audit.txt)
 
 Prepared for AFTS Tier 3. Verified locally with Lean 4.36.0.
+
+## The endpoint in Jacobi’s condition on a time scale
+
+John M. Davis · December 11, 2026
+
+A correction to the necessity direction of Bohner and Peterson’s Theorem 5.57. On [0,1] ∪ {2}, the Dirichlet functional is positive definite and the principal solution is invertible on (0,1], yet the sign test in Definition 5.56 gives D(1) = −1. Lean checks all three claims for the same coefficients.
+
+[Pinned proof repository](https://github.com/texasautiger/jacobi-endpoint-557/tree/266c866ef8319d92955006d58f20f54aa3d8c68a) · [Read the PDF](https://github.com/texasautiger/jacobi-endpoint-557/blob/266c866ef8319d92955006d58f20f54aa3d8c68a/paper/jacobi-endpoint-557.pdf) · [LaTeX source](https://github.com/texasautiger/jacobi-endpoint-557/blob/266c866ef8319d92955006d58f20f54aa3d8c68a/paper/jacobi-endpoint-557.tex) · [Lean proof](https://github.com/texasautiger/jacobi-endpoint-557/blob/266c866ef8319d92955006d58f20f54aa3d8c68a/Jacobi557.lean) · [Lean axiom audit](https://github.com/texasautiger/jacobi-endpoint-557/blob/266c866ef8319d92955006d58f20f54aa3d8c68a/audit.txt)
+
+Prepared for AFTS Tier 3. Verified locally with Lean 4.36.0.

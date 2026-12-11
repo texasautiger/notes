@@ -22,3 +22,6 @@
 [submodule "notes/green-sign-480"]
 	path = notes/green-sign-480
 	url = https://github.com/texasautiger/green-sign-480
+[submodule "notes/jacobi-endpoint-557"]
+	path = notes/jacobi-endpoint-557
+	url = https://github.com/texasautiger/jacobi-endpoint-557
