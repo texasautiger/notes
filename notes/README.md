@@ -20,7 +20,7 @@ A proof note on Bohner and Peterson’s Theorem 6.54. A mixed time scale exposes
 
 [Proof repository](https://github.com/texasautiger/upper-lower-solutions-654) · [Read the PDF](https://github.com/texasautiger/upper-lower-solutions-654/blob/7bd138489dd90333b7bbd32f72a0a0209a8aef5b/paper/upper-lower-solutions.pdf) · [Lean verification audit](https://github.com/texasautiger/upper-lower-solutions-654/blob/7bd138489dd90333b7bbd32f72a0a0209a8aef5b/audit.txt)
 
-**Status:** Submitted to AFTS as AFTS-N-2026-003 ([registration](https://github.com/timescales-lean/TimeScales/pull/33)); DOI pending.
+**Status:** Posted on AFTS as [AFTS-N-2026-003](https://timescales.org/archive.html#AFTS-N-2026-003) · DOI [10.5281/zenodo.25079938](https://doi.org/10.5281/zenodo.25079938).
 
 ## Backward jumps in time scale continuation: a finite dimensional estimate and a Banach space counterexample
 
@@ -28,7 +28,9 @@ John M. Davis · December 10, 2026
 
 A small extension of Bohner and Peterson’s Corollary 8.22. The predecessor estimate follows in finite dimension. In a separable infinite dimensional Banach space, a bijective jump map has a unique predecessor of zero of norm 2, exceeding the bound of 3/4. Its solution exists at every integer time.
 
-[Proof repository](https://github.com/texasautiger/backward-jumps-822) · [Read the PDF](https://github.com/texasautiger/backward-jumps-822/blob/a528cc11686b3bc7dcac20687fa26eee86333319/paper/backward-jumps-822.pdf) · [LaTeX source](https://github.com/texasautiger/backward-jumps-822/blob/a528cc11686b3bc7dcac20687fa26eee86333319/paper/backward-jumps-822.tex) · [Lean verification audit](https://github.com/texasautiger/backward-jumps-822/blob/a528cc11686b3bc7dcac20687fa26eee86333319/audit.txt)
+[Proof repository](https://github.com/texasautiger/backward-jumps-822) · [Read the PDF](https://github.com/texasautiger/backward-jumps-822/blob/87b57b978c8906ef7559830f5b1bb355f900606e/paper/backward-jumps-822.pdf) · [LaTeX source](https://github.com/texasautiger/backward-jumps-822/blob/87b57b978c8906ef7559830f5b1bb355f900606e/paper/backward-jumps-822.tex) · [Lean verification audit](https://github.com/texasautiger/backward-jumps-822/blob/87b57b978c8906ef7559830f5b1bb355f900606e/audit.txt)
+
+**Status:** Posted on AFTS as [AFTS-N-2026-002](https://timescales.org/archive.html#AFTS-N-2026-002) · DOI [10.5281/zenodo.25079934](https://doi.org/10.5281/zenodo.25079934).
 
 ## Reid's roundabout theorem on time scales: one-sided dense points matter
 
