@@ -17,3 +17,13 @@ John M. Davis · December 10, 2026
 A small extension of Bohner and Peterson’s Corollary 8.22. The predecessor estimate follows in finite dimension. In a separable infinite dimensional Banach space, a bijective jump map has a unique predecessor of zero of norm 2, exceeding the bound of 3/4. Its solution exists at every integer time.
 
 [Proof repository](https://github.com/texasautiger/backward-jumps-822) · [Read the PDF](https://github.com/texasautiger/backward-jumps-822/blob/a528cc11686b3bc7dcac20687fa26eee86333319/paper/backward-jumps-822.pdf) · [LaTeX source](https://github.com/texasautiger/backward-jumps-822/blob/a528cc11686b3bc7dcac20687fa26eee86333319/paper/backward-jumps-822.tex) · [Lean verification audit](https://github.com/texasautiger/backward-jumps-822/blob/a528cc11686b3bc7dcac20687fa26eee86333319/audit.txt)
+
+## Reid's roundabout theorem on time scales: one-sided dense points matter
+
+John M. Davis · December 10, 2026
+
+A correction note on Bohner and Peterson’s Theorem 7.43 (and Theorem 6.47, whose proof uses it), which the book states without proof. With the book’s definition of a dense point, the implication from disconjugacy to positivity of the quadratic functional fails: on T = [0, 1] ∪ {2}, the equation x^ΔΔ + π² x^σ = 0 is disconjugate, yet the functional vanishes on an admissible pair. The repaired theorem adds invertibility of the principal solution at one-sided dense points. It has been checked in Lean against the Archive of Formalized Time Scales (AFTS).
+
+[Proof repository](https://github.com/texasautiger/lean-reid-roundabout) · [Read the PDF (DOI)](https://doi.org/10.5281/zenodo.25072307) · [PDF on GitHub](https://github.com/texasautiger/lean-reid-roundabout/blob/32550bb6b289af889c7844216e1d1e8b1744959d/paper/reid-roundabout-note.pdf) · [LaTeX source](https://github.com/texasautiger/lean-reid-roundabout/blob/32550bb6b289af889c7844216e1d1e8b1744959d/paper/reid-roundabout-note.tex) · [Lean axiom audit](https://github.com/texasautiger/lean-reid-roundabout/blob/32550bb6b289af889c7844216e1d1e8b1744959d/scripts/audit_axioms.lean)
+
+**Status:** Posted on AFTS as [AFTS-N-2026-001](https://timescales.org/archive.html#AFTS-N-2026-001) · DOI [10.5281/zenodo.25072307](https://doi.org/10.5281/zenodo.25072307).
