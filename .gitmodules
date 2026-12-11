@@ -10,3 +10,6 @@
 [submodule "notes/jump-multiplier-criterion"]
 	path = notes/jump-multiplier-criterion
 	url = https://github.com/texasautiger/jump-multiplier-criterion
+[submodule "notes/nondecreasing-dirichlet-657"]
+	path = notes/nondecreasing-dirichlet-657
+	url = https://github.com/texasautiger/nondecreasing-dirichlet-657

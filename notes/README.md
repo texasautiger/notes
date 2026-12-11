@@ -50,4 +50,14 @@ Example 5.86 already states the limiting multiplier criterion on isolated time s
 
 [Pinned proof repository](https://github.com/texasautiger/jump-multiplier-criterion/tree/78f183c48c7998b65d6c9c5c36c51ae95e3ce53b) · [Read the PDF](https://github.com/texasautiger/jump-multiplier-criterion/blob/78f183c48c7998b65d6c9c5c36c51ae95e3ce53b/paper/jump-multiplier-criterion.pdf) · [LaTeX source](https://github.com/texasautiger/jump-multiplier-criterion/blob/78f183c48c7998b65d6c9c5c36c51ae95e3ce53b/paper/jump-multiplier-criterion.tex) · [Lean axiom audit](https://github.com/texasautiger/jump-multiplier-criterion/blob/78f183c48c7998b65d6c9c5c36c51ae95e3ce53b/audit.txt)
 
-**Status:** Prepared for AFTS Tier 3. Both modules built locally against the pinned AFTS revision.
+**Status:** Submitted to AFTS Tier 3 as a small extension in [issue #35](https://github.com/timescales-lean/TimeScales/issues/35).
+
+## Uniqueness under ordinary nondecrease for a Dirichlet problem on time scales
+
+John M. Davis · December 11, 2026
+
+A small extension of Bohner and Peterson’s Theorem 6.57. Ordinary nondecrease of the forcing yields existence and uniqueness of solution values on the closed boundary interval. A real example has distinct solutions with identical initial data although its Dirichlet solution with zero boundary data is unique.
+
+[Pinned proof repository](https://github.com/texasautiger/nondecreasing-dirichlet-657/tree/f5865bd37d75b0d65c0d4d5308f4280a78ace584) · [Read the PDF](https://github.com/texasautiger/nondecreasing-dirichlet-657/blob/f5865bd37d75b0d65c0d4d5308f4280a78ace584/paper/nondecreasing-dirichlet-657.pdf) · [LaTeX source](https://github.com/texasautiger/nondecreasing-dirichlet-657/blob/f5865bd37d75b0d65c0d4d5308f4280a78ace584/paper/nondecreasing-dirichlet-657.tex) · [Lean axiom audit](https://github.com/texasautiger/nondecreasing-dirichlet-657/blob/f5865bd37d75b0d65c0d4d5308f4280a78ace584/audit.txt)
+
+**Status:** Prepared for AFTS Tier 3. The theorem and example were checked locally with Lean 4.36.0.
