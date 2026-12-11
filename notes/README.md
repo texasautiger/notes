@@ -1,5 +1,17 @@
 # Time-scale notes
 
+Each note lives in its own repository, so that the Archive of Formalized Time Scales (AFTS) can verify it and Zenodo can give it a DOI. Each repository also appears as a folder in this directory: a git submodule pinned to the commit that AFTS verified. Clicking a folder on GitHub opens that commit of the note's repository.
+
+To add a note, create its repository, then run
+
+```
+git submodule add https://github.com/texasautiger/<repo> notes/<repo>
+git -C notes/<repo> checkout <commit>
+git add .gitmodules notes/<repo>
+```
+
+and add an entry below.
+
 ## Trapping solutions between upper and lower solutions on a time scale
 
 John M. Davis · December 10, 2026
