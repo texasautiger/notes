@@ -25,3 +25,6 @@
 [submodule "notes/jacobi-endpoint-557"]
 	path = notes/jacobi-endpoint-557
 	url = https://github.com/texasautiger/jacobi-endpoint-557
+[submodule "notes/endpoint-spectrum-4100"]
+	path = notes/endpoint-spectrum-4100
+	url = https://github.com/texasautiger/endpoint-spectrum-4100

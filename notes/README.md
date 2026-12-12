@@ -101,3 +101,13 @@ A correction to the necessity direction of Bohner and Peterson’s Theorem 5.57.
 [Pinned proof repository](https://github.com/texasautiger/jacobi-endpoint-557/tree/266c866ef8319d92955006d58f20f54aa3d8c68a) · [Read the PDF](https://github.com/texasautiger/jacobi-endpoint-557/blob/266c866ef8319d92955006d58f20f54aa3d8c68a/paper/jacobi-endpoint-557.pdf) · [LaTeX source](https://github.com/texasautiger/jacobi-endpoint-557/blob/266c866ef8319d92955006d58f20f54aa3d8c68a/paper/jacobi-endpoint-557.tex) · [Lean proof](https://github.com/texasautiger/jacobi-endpoint-557/blob/266c866ef8319d92955006d58f20f54aa3d8c68a/Jacobi557.lean) · [Lean axiom audit](https://github.com/texasautiger/jacobi-endpoint-557/blob/266c866ef8319d92955006d58f20f54aa3d8c68a/audit.txt)
 
 Prepared for AFTS Tier 3. Verified locally with Lean 4.36.0.
+
+## Endpoint dependence of the spectrum on the integer time scale
+
+John M. Davis · December 12, 2026
+
+A correction to the characteristic divergence assertion of Theorem 4.100. For the same normalized integer example, the right boundary at ρ(b) gives every real parameter as an eigenvalue, while the boundary at b gives an empty spectrum. Lean verifies (4.55) and the vanishing generalized zero count.
+
+[Pinned proof repository](https://github.com/texasautiger/endpoint-spectrum-4100/tree/758dbb304de9abd4c1e84cf2daddda37459c0ed3) · [Read the PDF](https://github.com/texasautiger/endpoint-spectrum-4100/blob/758dbb304de9abd4c1e84cf2daddda37459c0ed3/paper/characteristic-limit-4100.pdf) · [LaTeX source](https://github.com/texasautiger/endpoint-spectrum-4100/blob/758dbb304de9abd4c1e84cf2daddda37459c0ed3/paper/characteristic-limit-4100.tex) · [Lean proof](https://github.com/texasautiger/endpoint-spectrum-4100/blob/758dbb304de9abd4c1e84cf2daddda37459c0ed3/Characteristic4100.lean) · [Lean axiom audit](https://github.com/texasautiger/endpoint-spectrum-4100/blob/758dbb304de9abd4c1e84cf2daddda37459c0ed3/audit.txt)
+
+Prepared for AFTS Tier 3.
